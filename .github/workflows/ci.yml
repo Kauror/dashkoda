@@ -83,8 +83,9 @@ jobs:
       - name: Install uv and Python
         uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b # v8.1.0
         with:
+          # Host tests stay on 3.14.6: uv 0.11.29 cannot install newer patch releases. The image (Dockerfile) runs 3.14.11.
           version: 0.11.29
-          python-version: 3.14.11
+          python-version: 3.14.6
           enable-cache: true
 
       - name: Install Node
