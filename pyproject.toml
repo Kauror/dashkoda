@@ -5,12 +5,12 @@ description = "Internal management dashboard for the Estonian Chamber of Commerc
 readme = "README.md"
 requires-python = ">=3.14,<3.15"
 dependencies = [
-    "Django==5.2.16",
+    "Django==5.2.20",
     "google-auth==2.45.0",
     "gunicorn==26.0.0",
     "openpyxl==3.1.5",
     "psycopg[binary]==3.3.4",
-    "pypdf==6.15.0",
+    "pypdf==6.21.4",
     "requests==2.34.2",
     "whitenoise==6.12.0",
 ]
